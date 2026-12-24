@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "glannexa-connect/booking",
+	"title": "Glannexa Booking",
+	"category": "glannexa-connect",
+	"icon": "calendar-alt",
+	"description": "Your Glannexa online booking form. All plans (\"Powered by Glannexa\" on Free).",
+	"keywords": [
+		"booking",
+		"appointment",
+		"salon"
+	],
+	"textdomain": "glannexa-connect",
+	"attributes": {},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "glannexa-connect-blocks"
+}

@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "glannexa-connect/services",
+	"title": "Glannexa Services",
+	"category": "glannexa-connect",
+	"icon": "list-view",
+	"description": "Your services and prices from Glannexa. Professional and Premium plans.",
+	"keywords": [
+		"services",
+		"prices",
+		"menu"
+	],
+	"textdomain": "glannexa-connect",
+	"attributes": {
+		"layout": {
+			"type": "string",
+			"enum": [
+				"list",
+				"cards"
+			],
+			"default": "list"
+		},
+		"photos": {
+			"type": "boolean",
+			"default": true
+		},
+		"book": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "glannexa-connect-blocks"
+}
